@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Readify</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="feedback.html">Feedback</a>
+        </div>
+    </nav>
+
+    <section style="padding:40px;max-width:500px;margin:auto;">
+        <h2 style="text-align:center;">Share Your Thoughts 💌</h2>
+
+        <form id="feedbackForm">
+            <input type="text" id="name" placeholder="Your name">
+            <input type="email" id="email" placeholder="Your email">
+            <textarea id="message" placeholder="Your message"></textarea>
+            <button type="submit">Send Feedback</button>
+        </form>
+
+        <p id="formMessage" style="text-align:center;margin-top:15px;"></p>
+    </section>
+
+    <section style="max-width:500px;margin:40px auto;">
+        <h3>FAQ</h3>
+
+        <div class="faq-item">
+            <button class="faq-question">Is Readify free?</button>
+            <div class="faq-answer">Yes, Readify is completely free to use.</div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">Is my data saved?</button>
+            <div class="faq-answer">Yes, data is saved locally on your device.</div>
+        </div>
+    </section>
+
+    <script src="js/feedback.js"></script>
+</body>
+
+</html>

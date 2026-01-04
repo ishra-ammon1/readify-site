@@ -1,0 +1,260 @@
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* GLOBAL */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #fff0f5;
+    color: #3b2b2f;
+}
+
+
+/* NAVBAR */
+
+header {
+    background: #ffe1ec;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    position: relative;
+}
+
+.logo {
+    font-weight: 600;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #3b2b2f;
+    font-weight: 500;
+}
+
+
+/* HAMBURGER */
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.hamburger span {
+    height: 3px;
+    width: 25px;
+    background: #3b2b2f;
+    margin: 4px 0;
+}
+
+
+/* HERO SECTION */
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 80vh;
+}
+
+.hero-text {
+    padding: 80px;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-style: italic;
+    font-size: 1.2rem;
+}
+
+.author-box {
+    margin-top: 40px;
+}
+
+.hero-image {
+    background-image: url("../assets/images/hero-books.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* BOOK EXPLORER */
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.book-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-6px);
+}
+
+.book-card img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+
+/* MODAL */
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: #fff;
+    padding: 30px;
+    max-width: 500px;
+    border-radius: 14px;
+}
+
+
+/* TABLE */
+
+.modal table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.modal th,
+.modal td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.modal th {
+    background: #ffe1ec;
+}
+
+
+/* FORMS */
+
+input,
+select,
+textarea {
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+button {
+    padding: 10px 16px;
+    border: none;
+    background: #ffb6c1;
+    cursor: pointer;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #ff8fab;
+}
+
+
+/* FAQ */
+
+.faq-question {
+    width: 100%;
+    text-align: left;
+    background: #ffe1ec;
+    padding: 12px;
+    border: none;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    background: #fff;
+    transition: max-height 0.4s ease;
+    padding: 0 12px;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 120px;
+    padding: 12px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #fff0f5;
+    padding: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .hero-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-image {
+        height: 250px;
+    }
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        right: 0;
+        background: #ffe1ec;
+        width: 100%;
+        display: none;
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav-links a {
+        margin: 15px 0;
+    }
+    .hamburger {
+        display: flex;
+    }
+    .nav-links.show {
+        display: flex;
+    }
+}

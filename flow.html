@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reading Flow</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Readify</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explorer.html">Explore</a>
+            <a href="flow.html">Flow</a>
+        </div>
+    </nav>
+
+    <section style="padding:40px;text-align:center;">
+        <h2>Reading Flow 🌙</h2>
+        <p>Set the mood and track what you’ve finished.</p>
+
+        <!-- Cozy sound toggle -->
+        <div style="margin:30px;">
+            <button id="soundToggle">Play Cozy Sound</button>
+        </div>
+
+        <!-- Completed books -->
+        <div style="max-width:400px;margin:0 auto;">
+            <input type="text" id="completedBook" placeholder="Book you finished">
+            <button id="addBook">Add</button>
+        </div>
+
+        <ul id="completedList" style="max-width:400px;margin:20px auto;text-align:left;"></ul>
+    </section>
+
+    <script src="js/flow.js"></script>
+</body>
+
+</html>

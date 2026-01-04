@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Book Explorer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Readify</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explorer.html">Explore</a>
+        </div>
+    </nav>
+
+    <section style="padding:40px;text-align:center;">
+        <h2>Explore Books</h2>
+
+        <input type="text" id="searchInput" placeholder="Search by title or author">
+
+        <select id="genreFilter">
+    <option value="all">All Genres</option>
+    <option value="Contemporary Romance">Contemporary Romance</option>
+    <option value="Dark Romance">Dark Romance</option>
+    <option value="Fantasy Romance">Fantasy Romance</option>
+    <option value="Romance">Romance</option>
+  </select>
+    </section>
+
+    <div class="book-grid" id="bookGrid"></div>
+
+
+    <div class="modal" id="bookModal">
+        <div class="modal-content" id="modalContent"></div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/explorer.js"></script>
+</body>
+
+</html>

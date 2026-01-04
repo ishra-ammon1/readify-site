@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mood Reads</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Readify</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explorer.html">Explore</a>
+            <a href="recommender.html">Mood Reads</a>
+        </div>
+    </nav>
+
+    <section style="padding:40px;text-align:center;">
+        <h2>Find Your Next Read 💗</h2>
+
+        <select id="genreSelect">
+    <option value="all">Any Genre</option>
+    <option value="Romance">Romance</option>
+    <option value="Contemporary Romance">Contemporary Romance</option>
+    <option value="Fantasy Romance">Fantasy Romance</option>
+    <option value="Dark Romance">Dark Romance</option>
+  </select>
+
+        <select id="lengthSelect">
+    <option value="all">Any Length</option>
+    <option value="short">Short</option>
+    <option value="medium">Medium</option>
+    <option value="long">Long</option>
+  </select>
+
+        <div style="margin-top:20px;">
+            <button id="pickBtn">Pick a Book</button>
+            <button id="againBtn" style="display:none;">Pick Again</button>
+        </div>
+
+        <div id="resultBox" style="margin-top:30px;"></div>
+
+        <button id="saveBtn" style="display:none;margin-top:20px;">
+    Save to Reading List
+  </button>
+    </section>
+
+    <script src="js/data.js"></script>
+    <script src="js/recommender.js"></script>
+</body>
+
+</html>

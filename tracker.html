@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Reading Progress</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Readify</div>
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="explorer.html">Explore</a>
+            <a href="tracker.html">Progress</a>
+        </div>
+    </nav>
+
+    <section style="padding:40px;text-align:center;">
+        <h2>Reading Progress Tracker</h2>
+
+        <div style="max-width:400px;margin:30px auto;">
+            <input type="number" id="totalPages" placeholder="Total pages">
+            <input type="number" id="pagesRead" placeholder="Pages read">
+            <input type="number" id="speed" placeholder="Pages per day">
+            <button id="calculateBtn">Calculate</button>
+        </div>
+
+        <p id="progressText"></p>
+
+        <div style="max-width:400px;margin:20px auto;">
+            <div style="background:#eee;border-radius:10px;height:20px;">
+                <div id="progressBar" style="height:20px;width:0%;background:#ffb6c1;border-radius:10px;"></div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/tracker.js"></script>
+</body>
+
+</html>
